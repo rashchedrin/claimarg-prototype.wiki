@@ -18,4 +18,5 @@ User can:
 
 Stack:
 django,
-MySQL
+MySQL,
+vanilla typescript without frontend frameworks
